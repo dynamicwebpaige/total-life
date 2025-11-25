@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Total Life - Lily AI Coach",
+  "description": "A compassionate AI companion for senior wellness, featuring real-time voice conversation and photo memories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
